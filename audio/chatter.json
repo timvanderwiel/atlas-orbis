@@ -1,0 +1,366 @@
+{
+ "scenes": {
+  "intro": {
+   "open": "audio/chatter/intro-open.m4a",
+   "targets": {}
+  },
+  "empires": {
+   "open": "audio/chatter/empires-open.m4a",
+   "targets": {
+    "DZA": "audio/chatter/empires-DZA.m4a",
+    "MOZ": "audio/chatter/empires-MOZ.m4a",
+    "AGO": "audio/chatter/empires-AGO.m4a",
+    "SEN": "audio/chatter/empires-SEN.m4a",
+    "TZA": "audio/chatter/empires-TZA.m4a",
+    "BWA": "audio/chatter/empires-BWA.m4a"
+   }
+  },
+  "breakup": {
+   "open": "audio/chatter/breakup-open.m4a",
+   "targets": {
+    "UKR": "audio/chatter/breakup-UKR.m4a",
+    "BIH": "audio/chatter/breakup-BIH.m4a",
+    "TJK": "audio/chatter/breakup-TJK.m4a",
+    "EST": "audio/chatter/breakup-EST.m4a",
+    "CZE": "audio/chatter/breakup-CZE.m4a",
+    "SVN": "audio/chatter/breakup-SVN.m4a"
+   }
+  },
+  "slide": {
+   "open": "audio/chatter/slide-open.m4a",
+   "targets": {
+    "USA": "audio/chatter/slide-USA.m4a",
+    "VEN": "audio/chatter/slide-VEN.m4a",
+    "CAN": "audio/chatter/slide-CAN.m4a",
+    "KAZ": "audio/chatter/slide-KAZ.m4a",
+    "TJK": "audio/chatter/slide-TJK.m4a",
+    "PER": "audio/chatter/slide-PER.m4a"
+   }
+  },
+  "strait": {
+   "open": "audio/chatter/strait-open.m4a",
+   "targets": {
+    "CHN": "audio/chatter/strait-CHN.m4a",
+    "IND": "audio/chatter/strait-IND.m4a",
+    "DEU": "audio/chatter/strait-DEU.m4a",
+    "JPN": "audio/chatter/strait-JPN.m4a"
+   }
+  },
+  "hotspots": {
+   "open": "audio/chatter/hotspots-open.m4a",
+   "targets": {
+    "UKR": "audio/chatter/hotspots-UKR.m4a",
+    "YEM": "audio/chatter/hotspots-YEM.m4a",
+    "SDN": "audio/chatter/hotspots-SDN.m4a",
+    "ARE": "audio/chatter/hotspots-ARE.m4a",
+    "AUS": "audio/chatter/hotspots-AUS.m4a",
+    "SWE": "audio/chatter/hotspots-SWE.m4a"
+   }
+  },
+  "war": {
+   "open": "audio/chatter/war-open.m4a",
+   "targets": {
+    "UKR": "audio/chatter/war-UKR.m4a",
+    "SDN": "audio/chatter/war-SDN.m4a",
+    "PSE": "audio/chatter/war-PSE.m4a",
+    "CAN": "audio/chatter/war-CAN.m4a",
+    "MYS": "audio/chatter/war-MYS.m4a",
+    "CZE": "audio/chatter/war-CZE.m4a"
+   }
+  },
+  "outbreak": {
+   "open": "audio/chatter/outbreak-open.m4a",
+   "targets": {
+    "COD": "audio/chatter/outbreak-COD.m4a",
+    "MOZ": "audio/chatter/outbreak-MOZ.m4a",
+    "CAF": "audio/chatter/outbreak-CAF.m4a",
+    "DEU": "audio/chatter/outbreak-DEU.m4a",
+    "BEL": "audio/chatter/outbreak-BEL.m4a",
+    "SWE": "audio/chatter/outbreak-SWE.m4a"
+   }
+  },
+  "displaced": {
+   "open": "audio/chatter/displaced-open.m4a",
+   "targets": {
+    "SDN": "audio/chatter/displaced-SDN.m4a",
+    "SYR": "audio/chatter/displaced-SYR.m4a",
+    "UKR": "audio/chatter/displaced-UKR.m4a",
+    "DEU": "audio/chatter/displaced-DEU.m4a",
+    "TUR": "audio/chatter/displaced-TUR.m4a",
+    "UGA": "audio/chatter/displaced-UGA.m4a"
+   }
+  },
+  "migration": {
+   "open": "audio/chatter/migration-open.m4a",
+   "targets": {
+    "USA": "audio/chatter/migration-USA.m4a",
+    "DEU": "audio/chatter/migration-DEU.m4a",
+    "SAU": "audio/chatter/migration-SAU.m4a",
+    "GBR": "audio/chatter/migration-GBR.m4a",
+    "FRA": "audio/chatter/migration-FRA.m4a"
+   }
+  },
+  "safety": {
+   "open": "audio/chatter/safety-open.m4a",
+   "targets": {
+    "PSE": "audio/chatter/safety-PSE.m4a",
+    "UKR": "audio/chatter/safety-UKR.m4a",
+    "SDN": "audio/chatter/safety-SDN.m4a",
+    "IDN": "audio/chatter/safety-IDN.m4a",
+    "KOR": "audio/chatter/safety-KOR.m4a",
+    "CHN": "audio/chatter/safety-CHN.m4a"
+   }
+  },
+  "military": {
+   "open": "audio/chatter/military-open.m4a",
+   "targets": {
+    "USA": "audio/chatter/military-USA.m4a",
+    "RUS": "audio/chatter/military-RUS.m4a",
+    "CHN": "audio/chatter/military-CHN.m4a",
+    "CRI": "audio/chatter/military-CRI.m4a",
+    "ISL": "audio/chatter/military-ISL.m4a",
+    "PAN": "audio/chatter/military-PAN.m4a"
+   }
+  },
+  "sea": {
+   "open": "audio/chatter/sea-open.m4a",
+   "targets": {
+    "MHL": "audio/chatter/sea-MHL.m4a",
+    "MDV": "audio/chatter/sea-MDV.m4a",
+    "KIR": "audio/chatter/sea-KIR.m4a",
+    "BTN": "audio/chatter/sea-BTN.m4a",
+    "NPL": "audio/chatter/sea-NPL.m4a",
+    "LSO": "audio/chatter/sea-LSO.m4a"
+   }
+  },
+  "forest": {
+   "open": "audio/chatter/forest-open.m4a",
+   "targets": {
+    "BRA": "audio/chatter/forest-BRA.m4a",
+    "IDN": "audio/chatter/forest-IDN.m4a",
+    "COD": "audio/chatter/forest-COD.m4a",
+    "CHN": "audio/chatter/forest-CHN.m4a",
+    "IND": "audio/chatter/forest-IND.m4a",
+    "VNM": "audio/chatter/forest-VNM.m4a"
+   }
+  },
+  "dark": {
+   "open": "audio/chatter/dark-open.m4a",
+   "targets": {
+    "NGA": "audio/chatter/dark-NGA.m4a",
+    "COD": "audio/chatter/dark-COD.m4a",
+    "ETH": "audio/chatter/dark-ETH.m4a",
+    "KHM": "audio/chatter/dark-KHM.m4a",
+    "NPL": "audio/chatter/dark-NPL.m4a",
+    "BGD": "audio/chatter/dark-BGD.m4a"
+   }
+  },
+  "water": {
+   "open": "audio/chatter/water-open.m4a",
+   "targets": {
+    "KWT": "audio/chatter/water-KWT.m4a",
+    "ARE": "audio/chatter/water-ARE.m4a",
+    "SAU": "audio/chatter/water-SAU.m4a",
+    "BOL": "audio/chatter/water-BOL.m4a",
+    "COD": "audio/chatter/water-COD.m4a",
+    "BEN": "audio/chatter/water-BEN.m4a"
+   }
+  },
+  "nature": {
+   "open": "audio/chatter/nature-open.m4a",
+   "targets": {
+    "MDG": "audio/chatter/nature-MDG.m4a",
+    "ECU": "audio/chatter/nature-ECU.m4a",
+    "BRA": "audio/chatter/nature-BRA.m4a",
+    "TZA": "audio/chatter/nature-TZA.m4a",
+    "ZMB": "audio/chatter/nature-ZMB.m4a",
+    "BGR": "audio/chatter/nature-BGR.m4a"
+   }
+  },
+  "children": {
+   "open": "audio/chatter/children-open.m4a",
+   "targets": {
+    "NGA": "audio/chatter/children-NGA.m4a",
+    "SOM": "audio/chatter/children-SOM.m4a",
+    "TCD": "audio/chatter/children-TCD.m4a",
+    "MWI": "audio/chatter/children-MWI.m4a",
+    "AGO": "audio/chatter/children-AGO.m4a",
+    "ETH": "audio/chatter/children-ETH.m4a"
+   }
+  },
+  "life": {
+   "open": "audio/chatter/life-open.m4a",
+   "targets": {
+    "NGA": "audio/chatter/life-NGA.m4a",
+    "TCD": "audio/chatter/life-TCD.m4a",
+    "SOM": "audio/chatter/life-SOM.m4a",
+    "CHN": "audio/chatter/life-CHN.m4a",
+    "DZA": "audio/chatter/life-DZA.m4a",
+    "IRN": "audio/chatter/life-IRN.m4a"
+   }
+  },
+  "crowd": {
+   "open": "audio/chatter/crowd-open.m4a",
+   "targets": {
+    "P:Shenzhen": "audio/chatter/crowd-P:Shenzhen.m4a",
+    "P:Tokyo": "audio/chatter/crowd-P:Tokyo.m4a",
+    "P:Shanghai": "audio/chatter/crowd-P:Shanghai.m4a",
+    "P:The Sahara": "audio/chatter/crowd-P:The Sahara.m4a",
+    "P:Siberia": "audio/chatter/crowd-P:Siberia.m4a",
+    "P:The Outback": "audio/chatter/crowd-P:The Outback.m4a"
+   }
+  },
+  "empire": {
+   "open": "audio/chatter/empire-open.m4a",
+   "targets": {
+    "GRL": "audio/chatter/empire-GRL.m4a",
+    "NCL": "audio/chatter/empire-NCL.m4a",
+    "ESH": "audio/chatter/empire-ESH.m4a",
+    "FLK": "audio/chatter/empire-FLK.m4a",
+    "PRI": "audio/chatter/empire-PRI.m4a"
+   }
+  },
+  "ice": {
+   "open": "audio/chatter/ice-open.m4a",
+   "targets": {
+    "RUS": "audio/chatter/ice-RUS.m4a",
+    "CAN": "audio/chatter/ice-CAN.m4a",
+    "NOR": "audio/chatter/ice-NOR.m4a",
+    "USA": "audio/chatter/ice-USA.m4a",
+    "DNK": "audio/chatter/ice-DNK.m4a"
+   }
+  },
+  "workers": {
+   "open": "audio/chatter/workers-open.m4a",
+   "targets": {
+    "KOR": "audio/chatter/workers-KOR.m4a",
+    "ITA": "audio/chatter/workers-ITA.m4a",
+    "ESP": "audio/chatter/workers-ESP.m4a",
+    "NER": "audio/chatter/workers-NER.m4a",
+    "COD": "audio/chatter/workers-COD.m4a",
+    "AGO": "audio/chatter/workers-AGO.m4a"
+   }
+  },
+  "warming": {
+   "open": "audio/chatter/warming-open.m4a",
+   "targets": {
+    "MLI": "audio/chatter/warming-MLI.m4a",
+    "ARE": "audio/chatter/warming-ARE.m4a",
+    "KWT": "audio/chatter/warming-KWT.m4a",
+    "RUS": "audio/chatter/warming-RUS.m4a",
+    "CAN": "audio/chatter/warming-CAN.m4a",
+    "TJK": "audio/chatter/warming-TJK.m4a"
+   }
+  },
+  "losers": {
+   "open": "audio/chatter/losers-open.m4a",
+   "targets": {
+    "JPN": "audio/chatter/losers-JPN.m4a",
+    "GHA": "audio/chatter/losers-GHA.m4a",
+    "TUN": "audio/chatter/losers-TUN.m4a",
+    "ZMB": "audio/chatter/losers-ZMB.m4a",
+    "GIN": "audio/chatter/losers-GIN.m4a",
+    "PHL": "audio/chatter/losers-PHL.m4a"
+   }
+  },
+  "online": {
+   "open": "audio/chatter/online-open.m4a",
+   "targets": {
+    "BDI": "audio/chatter/online-BDI.m4a",
+    "UGA": "audio/chatter/online-UGA.m4a",
+    "TCD": "audio/chatter/online-TCD.m4a",
+    "KAZ": "audio/chatter/online-KAZ.m4a",
+    "SAU": "audio/chatter/online-SAU.m4a",
+    "CHN": "audio/chatter/online-CHN.m4a"
+   }
+  },
+  "clean": {
+   "open": "audio/chatter/clean-open.m4a",
+   "targets": {
+    "SAU": "audio/chatter/clean-SAU.m4a",
+    "DZA": "audio/chatter/clean-DZA.m4a",
+    "BGD": "audio/chatter/clean-BGD.m4a",
+    "KHM": "audio/chatter/clean-KHM.m4a",
+    "GBR": "audio/chatter/clean-GBR.m4a",
+    "PRT": "audio/chatter/clean-PRT.m4a"
+   }
+  },
+  "women": {
+   "open": "audio/chatter/women-open.m4a",
+   "targets": {
+    "YEM": "audio/chatter/women-YEM.m4a",
+    "PNG": "audio/chatter/women-PNG.m4a",
+    "NGA": "audio/chatter/women-NGA.m4a",
+    "RWA": "audio/chatter/women-RWA.m4a",
+    "CUB": "audio/chatter/women-CUB.m4a",
+    "NIC": "audio/chatter/women-NIC.m4a"
+   }
+  },
+  "carbon": {
+   "open": "audio/chatter/carbon-open.m4a",
+   "targets": {
+    "SAU": "audio/chatter/carbon-SAU.m4a",
+    "ARE": "audio/chatter/carbon-ARE.m4a",
+    "AUS": "audio/chatter/carbon-AUS.m4a",
+    "SOM": "audio/chatter/carbon-SOM.m4a",
+    "COD": "audio/chatter/carbon-COD.m4a",
+    "CAF": "audio/chatter/carbon-CAF.m4a"
+   }
+  },
+  "energy": {
+   "open": "audio/chatter/energy-open.m4a",
+   "targets": {
+    "MAR": "audio/chatter/energy-MAR.m4a",
+    "JPN": "audio/chatter/energy-JPN.m4a",
+    "KOR": "audio/chatter/energy-KOR.m4a",
+    "NOR": "audio/chatter/energy-NOR.m4a",
+    "SSD": "audio/chatter/energy-SSD.m4a",
+    "COG": "audio/chatter/energy-COG.m4a"
+   }
+  },
+  "faiths": {
+   "open": "audio/chatter/faiths-open.m4a",
+   "targets": {
+    "USA": "audio/chatter/faiths-USA.m4a",
+    "IDN": "audio/chatter/faiths-IDN.m4a",
+    "IND": "audio/chatter/faiths-IND.m4a",
+    "THA": "audio/chatter/faiths-THA.m4a",
+    "ISR": "audio/chatter/faiths-ISR.m4a",
+    "CHN": "audio/chatter/faiths-CHN.m4a"
+   }
+  },
+  "onefaith": {
+   "open": "audio/chatter/onefaith-open.m4a",
+   "targets": {
+    "AFG": "audio/chatter/onefaith-AFG.m4a",
+    "PNG": "audio/chatter/onefaith-PNG.m4a",
+    "KHM": "audio/chatter/onefaith-KHM.m4a",
+    "SGP": "audio/chatter/onefaith-SGP.m4a",
+    "KOR": "audio/chatter/onefaith-KOR.m4a",
+    "TGO": "audio/chatter/onefaith-TGO.m4a"
+   }
+  },
+  "faithlines": {
+   "open": "audio/chatter/faithlines-open.m4a",
+   "targets": {
+    "P:Punjab": "audio/chatter/faithlines-P:Punjab.m4a",
+    "P:Xinjiang": "audio/chatter/faithlines-P:Xinjiang.m4a",
+    "P:Bali": "audio/chatter/faithlines-P:Bali.m4a",
+    "P:Bangsamoro": "audio/chatter/faithlines-P:Bangsamoro.m4a",
+    "P:Northern Nigeria": "audio/chatter/faithlines-P:Northern Nigeria.m4a",
+    "P:Eastern Germany": "audio/chatter/faithlines-P:Eastern Germany.m4a"
+   }
+  },
+  "outro": {
+   "open": "audio/chatter/outro-open.m4a",
+   "targets": {
+    "CAF": "audio/chatter/outro-CAF.m4a",
+    "SSD": "audio/chatter/outro-SSD.m4a",
+    "SOM": "audio/chatter/outro-SOM.m4a",
+    "NOR": "audio/chatter/outro-NOR.m4a",
+    "CHE": "audio/chatter/outro-CHE.m4a",
+    "SWE": "audio/chatter/outro-SWE.m4a"
+   }
+  }
+ }
+}
