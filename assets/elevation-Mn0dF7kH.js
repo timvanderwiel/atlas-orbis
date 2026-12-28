@@ -1,4 +1,4 @@
-import{Dr as e,Gt as t}from"./index-DlBxnhra.js";var n={value:null},r={value:0};function i(i){new e().load(`./data/elevation.jpg`,e=>{e.minFilter=t,e.anisotropy=8,e.generateMipmaps=!0,n.value=e,r.value=1,i(e)})}var a=`
+import{Dr as e,Gt as t}from"./index-A1y67Qpn.js";var n={value:null},r={value:0};function i(i){new e().load(`./data/elevation.jpg`,e=>{e.minFilter=t,e.anisotropy=8,e.generateMipmaps=!0,n.value=e,r.value=1,i(e)})}var a=`
   uniform sampler2D uElev; uniform float uElevOn;
   vec2 llOf(vec3 n){ return vec2(degrees(asin(clamp(n.y, -1.0, 1.0))), 90.0 - degrees(atan(n.z, n.x))); }
   vec3 dirOf(float lat, float lng){ float phi = radians(90.0 - lat), th = radians(90.0 - lng);
